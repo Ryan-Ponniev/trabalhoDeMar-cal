@@ -1,0 +1,52 @@
+body {
+    background: #fffaf3;
+}
+
+img{
+    height: 100px;
+}
+
+.marca {
+    color: orange;
+}
+
+.btn-laranja {
+    background: orange;
+    color: white;
+}
+
+.btn-laranja:hover {
+    background: darkorange;
+    color: white;
+}
+
+.bg-laranja {
+    background: orange;
+}
+
+.hero {
+    background-color: orange;
+    color: white;
+    height: 300px;
+}
+
+.foto {
+    background: #ffe8d1;
+    font-size: 4rem;
+    text-align: center;
+    padding: 20px;
+}
+
+.foto.grande {
+    font-size: 8rem;
+}
+
+.preco {
+    color: darkorange;
+    font-weight: bold;
+}
+
+footer {
+    background: #333;
+    color: white;
+}
