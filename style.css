@@ -2,10 +2,6 @@ body {
     background: #fffaf3;
 }
 
-img{
-    height: 100px;
-}
-
 .marca {
     color: orange;
 }
@@ -27,18 +23,29 @@ img{
 .hero {
     background-color: orange;
     color: white;
-    height: 300px;
+    min-height: 300px;
 }
 
 .foto {
     background: #ffe8d1;
-    font-size: 4rem;
     text-align: center;
     padding: 20px;
 }
 
-.foto.grande {
-    font-size: 8rem;
+.foto img {
+    height: 100px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.foto.grande img {
+    height: 220px;
+}
+
+.mini {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
 }
 
 .preco {
